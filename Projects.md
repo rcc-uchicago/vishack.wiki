@@ -1,0 +1,93 @@
+# Welcome To 2018 RCC Visualization Hackathon Wiki!
+
+## Join the existing projects, or add a new project:
+
+***
+
+### [Darwin Notes Reconstruction](https://github.com/RCCVisHack/darwin-notes-image-processing)
+* #### Description:
+   * The project started at the Hack the Stacks Hackathon of American Museum of Natural History.
+   * [Background of the project](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes)
+   * Aims: Develop better visualization methods to do faster matching of 1-D plot
+* #### Team:
+   * Luis Ibanez
+   * `Add_your_name_here`
+
+*** 
+
+### Vibrotactile Volume Rendering for VR Scientific Presentation
+* #### Description:
+   * Using existing haptics in VR controllers to augment interactions w/ volume reconstructions + make scientific
+presentation more accessible to blind/blind-deaf individuals
+   * Jas: “During VR demos of my existing work, users have responded positively to haptic feedback when interacting with 3D buttons. The hackathon will be a fun opportunity to explore haptics for scientific presentation, which may add to my viz and art practices.”
+   * Hardware: HTC Vive
+* #### Team:
+   * Jas (Eduoard) Brooks
+   * `Add_your_name_here`
+
+*** 
+
+### [3D modeling of data structures](https://github.com/RCCVisHack/3Ddatastructures)
+* #### Description:
+   * The project itself is creating 3D models of data types by randomly generating values, by using OpenSCAD to code the models instead of drawing them by hand. 
+   * Sydney: “Part of my time constraint was that while I wanted to build functions to do this, I ended up hard-coding in all the shapes and their dimensions and ended up making only 3 data structures: lists, trees, and matrices. I wanted to include dataframes and networks, and I was brainstorming more before our time got prohibitively limited. I worked on making functions over the summer a little, but because of other commitments, I didn't get very far and they don't do much.”
+
+* #### Team:
+   * Sydney Purdue
+   * `Add_your_name_here`
+
+*** 
+
+### Multi-view stereo 3D reconstruction using uncalibrated cameras
+* #### Description:
+   * Accurate, large-scale 3D reconstruction of buildings on campus (or more ambitiously, of a large chunk of campus such as the quad) using a state-of-the-art structure-from-motion/multi-view stereo implementation such as COLMAP.   
+   * The project could consist of the following steps:
+       * Camera calibration--using OpenCV (writing simple python/C++ code) and a calibration pattern (printing out a checkboard and pasting it onto cardboard) to get the camera parameters.  This step is strictly not required by software like [COLMAP](https://colmap.github.io/index.html) but it would result in higher-quality point clouds
+       * Walking around campus with the DSLR (it's basically [this](https://cdn-4.nikon-cdn.com/e/Q5NM96RZZo-YRYNeYvAi9beHK4x3L-8mX69Pbfins6uoaVNXHwOCnUTkkiDJrrHl/Views/25472_D3100_right.png) camera) to gather a few hundred images from various viewpoints, aiming to get good coverage
+       * Using SfM software to reconstruct the building point clouds and multi-view stereo to densify the reconstructions
+       * If there's time, [georeferencing](https://en.wikipedia.org/wiki/Georeferencing) the point clouds to create an accurate 3D walk-through map
+   * [Here](https://www.youtube.com/watch?v=GdPeydPbM0g&list=PLRXRxTxAgO0dZSEtBTQxX0ObLJ_g7yVku)'s an example of a famous structure-from-motion where an uncalibrated set of tourist photographs were used to reconstruct various buildings in Rome and Venice (these point clouds are rather sparse).
+   * Aims: The result would be a 3D point cloud (and/or mesh) of a building/buildings on campus that could then be imported into graphics software and then rendered as a walk-through movie or in a VR headset, etc.
+   * Hardware: DSLR camera
+* #### Team:
+   * Igor Vasiljevic
+   * `Add_your_name_here`
+
+***
+
+### 3D visualization of energy/vorticity distribution of confined turbulent flows using Houdini
+* #### Description:
+   * Use [SlideFX Houdini](https://www.sidefx.com/) in order to visualize our experimental results beautifully. We have a 3D data (x, y, z, energy) taken from the experiments stored as [text images](https://imagej.nih.gov/ij/docs/guide/146-26.html) (See Sect. 26.10.4) that can be loaded on ImageJ.
+   * The project consists of two parts:
+       * 1) Visualization of 3D energy isosurfaces
+       * 2) 3D Visualization of the experiment
+   * Preliminary work for part 1): 3D visualization of the data was attempted on ImageJ, [MayaVi](http://docs.enthought.com/mayavi/mayavi/) (python), and [Imaris3D/4D](http://www.bitplane.com/imaris/imaris) software – see the provided samples
+   * SlideFX Houdini might do a better/equivalent job. Also, it is a good starting point for us to learn about Houdini.
+   * We were inspired by the capability of Houdini in 3D visualization as shown in papers such as [this](http://multires.caltech.edu/pubs/Smoke.pdf).
+   * We conduct experiments of colliding multiple smoke rings. It would be nice to have a schematic animation of the experiments, and Houdini seems to be helpful.
+   * Aims: Get familiar with [SlideFX](https://www.sidefx.com/) Houdini in order to visualize the experimental results beautifully.
+* #### Team:
+   * Takumi Matsuzawa
+   * Robert Morton
+   * `Add_your_name_here`
+
+*** 
+
+### 7.	Visualization of international trade, economic, and sociopolitical interaction
+* #### Description:
+   * We have a program using AFrame to create web-based immersive visualizations that combine geography and networks, and we'd like to push this in some new directions like being driven by live data more easily.
+   * Aims: Getting new inspirational ideas
+
+* #### Team:
+   * John Murphy
+   * `Add_your_name_here`
+
+*** 
+
+### Modeling Amyloid Abeta Intersection with Lipid Bilayer
+* #### Description:
+   * 
+
+* #### Team:
+   * Esmael Haddadian
+   * `Add_your_name_here`
