@@ -93,6 +93,8 @@ presentation more accessible to blind/blind-deaf individuals
    * Esmael Haddadian
    * `Add_your_name_here`
 
+***
+
 ### Mapping Chicago neighborhoods using Choropleth in D3
 * #### Description:
    * 
