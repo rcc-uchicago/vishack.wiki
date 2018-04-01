@@ -103,3 +103,14 @@ presentation more accessible to blind/blind-deaf individuals
    * Jamie Olds
    * Jeff Tharsen
    * `Add_your_name_here`
+
+***
+
+### Visualizing sound to invoke synesthesia
+* #### Description: 
+    * Use Python, JavaScript, and three.js libraries to visualize sound as colors in an attempt to train the brain to view sound. 
+    * Aims: To replicate synesthesia in individuals without it to cause an amalgamation of senses.
+
+* #### Team:
+   * Giselle Requejo
+   * `Add_your_name_here`
