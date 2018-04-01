@@ -92,3 +92,12 @@ presentation more accessible to blind/blind-deaf individuals
 * #### Team:
    * Esmael Haddadian
    * `Add_your_name_here`
+
+### Mapping Chicago neighborhoods using Choropleth in D3
+* #### Description:
+   * 
+
+* #### Team:
+   * Jamie Olds
+   * Jeff Tharsen
+   * `Add_your_name_here`
