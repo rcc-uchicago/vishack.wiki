@@ -69,6 +69,7 @@ presentation more accessible to blind/blind-deaf individuals
 * #### Team:
    * Takumi Matsuzawa
    * Robert Morton
+   * Michael David Cronin
    * `Add_your_name_here`
 
 *** 
