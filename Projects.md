@@ -15,7 +15,7 @@
 
 *** 
 
-### Vibrotactile Volume Rendering for VR Scientific Presentation
+### [Vibrotactile Volume Rendering for VR Scientific Presentation](https://github.com/RCCVisHack/vibrotactile_volume_rendering)
 * #### Description:
    * Using existing haptics in VR controllers to augment interactions w/ volume reconstructions + make scientific
 presentation more accessible to blind/blind-deaf individuals
