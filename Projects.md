@@ -115,3 +115,12 @@ presentation more accessible to blind/blind-deaf individuals
 * #### Team:
    * Giselle Requejo
    * `Add_your_name_here`
+
+***
+
+### Virtual Yoga Trainer
+* #### Description: 
+    
+* #### Team:
+   * Jay Ong
+   * `Add_your_name_here`
