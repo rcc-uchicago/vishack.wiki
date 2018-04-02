@@ -82,6 +82,7 @@ presentation more accessible to blind/blind-deaf individuals
 * #### Team:
    * John Murphy
    * Huimei Wang
+   * Fiona Fan
    * `Add_your_name_here`
 
 *** 
