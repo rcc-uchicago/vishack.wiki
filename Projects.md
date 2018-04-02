@@ -55,7 +55,7 @@ presentation more accessible to blind/blind-deaf individuals
 
 ***
 
-### 3D visualization of energy/vorticity distribution of confined turbulent flows using Houdini
+### [3D visualization of energy/vorticity distribution of confined turbulent flows using Houdini](https://github.com/RCCVisHack/houdini_turbulence)
 * #### Description:
    * Use [SlideFX Houdini](https://www.sidefx.com/) in order to visualize our experimental results beautifully. We have a 3D data (x, y, z, energy) taken from the experiments stored as [text images](https://imagej.nih.gov/ij/docs/guide/146-26.html) (See Sect. 26.10.4) that can be loaded on ImageJ.
    * The project consists of two parts:
