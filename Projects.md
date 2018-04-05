@@ -97,7 +97,7 @@ presentation more accessible to blind/blind-deaf individuals
 
 ***
 
-### Mapping Chicago neighborhoods using Choropleth in D3
+### [Mapping Chicago neighborhoods using Choropleth in D3](http://bl.ocks.org/stevenae/8362841)
 * #### Description:
    * The Chloropleth in Javascript D3 is designed to visualize data about counties within the U.S., but what if one wanted to use smaller divisions, like neighborhoods in Chicago?  We will be modifying the Chloropleth framework to display GeoJSON entities provided by the city of Chicago, and then we will link that map to various neighborhood-level data sources.
 
