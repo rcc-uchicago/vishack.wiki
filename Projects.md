@@ -74,19 +74,6 @@ presentation more accessible to blind/blind-deaf individuals
 
 *** 
 
-### Visualization of international trade, economic, and sociopolitical interaction
-* #### Description:
-   * We have a program using AFrame to create web-based immersive visualizations that combine geography and networks, and we'd like to push this in some new directions like being driven by live data more easily.
-   * Aims: Getting new inspirational ideas
-
-* #### Team:
-   * John Murphy
-   * Huimei Wang
-   * Fiona Fan
-   * `Add_your_name_here`
-
-*** 
-
 ### Modeling Amyloid Abeta Intersection with Lipid Bilayer
 * #### Description:
    * 
