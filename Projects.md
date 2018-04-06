@@ -80,6 +80,7 @@ presentation more accessible to blind/blind-deaf individuals
 
 * #### Team:
    * Jamie Olds
+   * Cosmin Deaconu
    * Jeff Tharsen
    * Fiona Fan
    * `Add_your_name_here`
