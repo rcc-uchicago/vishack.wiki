@@ -17,7 +17,8 @@
 
 ### Prototyping with androidthings
 * #### Description:
-   * 
+   * [Get started](https://developer.android.com/things/get-started/kits.html)
+   * [Starter projects and sample code](https://developer.android.com/things/sdk/samples-drivers.html) 
 * #### Team:
    * Sarah Lain
    * `Add_your_name_here`
