@@ -56,7 +56,7 @@ presentation more accessible to blind/blind-deaf individuals
 
 *** 
 
-### Multi-view stereo 3D reconstruction using uncalibrated cameras
+### Multi-view stereo 3D reconstruction 
 * #### Description:
    * Accurate, large-scale 3D reconstruction of buildings on campus (or more ambitiously, of a large chunk of campus such as the quad) using a state-of-the-art structure-from-motion/multi-view stereo implementation such as COLMAP.   
    * The project could consist of the following steps:
