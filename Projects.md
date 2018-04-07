@@ -108,7 +108,6 @@ presentation more accessible to blind/blind-deaf individuals
    * Jamie Olds
    * Cosmin Deaconu
    * Jeff Tharsen
-   * Fiona Fan
    * `Add_your_name_here`
 
 ***
@@ -120,6 +119,8 @@ presentation more accessible to blind/blind-deaf individuals
 
 * #### Team:
    * Giselle Requejo
+   * Shen Han
+   * Fiona Fan
    * `Add_your_name_here`
 
 ***
