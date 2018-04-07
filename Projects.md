@@ -9,10 +9,9 @@
    * [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin), before writing [The Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species), took notes for over 20 years.
      * He took this notes in different notebooks
      * He then cut (with scissors) and paste them in different notebooks
-     * This project aims at reconstructing the original notes before they were cut.
-   * This project started at the Hack the Stacks Hackathon of [American Museum of Natural History](http://amnh.org).
-   * [Background of the project](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes)
-   * [Slides Update](https://docs.google.com/presentation/d/11HTW6JCgpY_z7CiMPOE3drMDaRpWZQqjM6XePSCm3KM/edit#slide=id.p4)
+     * This project aims at reconstructing the original notes before they were cut
+   * This project started at the [Hack the Stacks](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes) Hackathon at [American Museum of Natural History](http://amnh.org) 
+   * [Slides Update - June 2017](https://docs.google.com/presentation/d/11HTW6JCgpY_z7CiMPOE3drMDaRpWZQqjM6XePSCm3KM/edit#slide=id.p4)
    * Aims: Develop better visualization methods to do faster matching of 1-D plot
  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Darwin_Tree_1837.png/355px-Darwin_Tree_1837.png" height=500>
 
