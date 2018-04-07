@@ -118,7 +118,12 @@ presentation more accessible to blind/blind-deaf individuals
 ***
 
 ### Virtual Yoga Trainer
-* #### Description: 
+* #### Description:
+    * 1) Visualize the activation layers of a tensorflow model that does human pose classification.
+    * 2) Visualize learned features from a trained ResNet Classifier in higher dimensional space (probably via t-SNE). 
+    * This is an example of the classification algorithm implemented in a mobile application that does Yoga Pose classification: 
+    
+
     
 * #### Team:
    * Jay Ong
