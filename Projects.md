@@ -78,7 +78,7 @@ presentation more accessible to blind/blind-deaf individuals
     * The 1000 Genomes data contains genome sequence data from ~2,500 individuals from 26 populations across the globe. This results in a table of variant frequencies per population.  This table has 88 million rows and 26 populations.  We have been working on different approaches to visualize this data. 
     * A first approach is using a genome browser we developed in collaboration with RCC [[http://popgen.uchicago.edu/ggv/]].  The browser shows a map for one variant at a time, which is nice but does not convey what typical geographic patterns in the data are. 
     * Current problem statement: Find efficient elegant visualization techniques to represent the relative abundance of different geographic patterns in the data.   
-    * Preliminary work: We have applied several generic clustering algorithms on the variant frequency table.  Thus we have cluster labels per variants.
+    * Preliminary work: We have applied several generic clustering algorithms on the variant frequency table.  Thus we have cluster labels per variants.  [[https://www.dropbox.com/s/0o29umcw5rwzgi0/GeoDist_Summary_2018.pdf]]
     * Possibilities for today:
       * Refine code for visualizing the clustering results and integrating with GGV.
       * Help conceptualize and implement a model for the probability distribution over geographic patterns. We have a preliminary idea, that needs fleshing out and implementation. 
