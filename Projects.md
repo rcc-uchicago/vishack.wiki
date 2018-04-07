@@ -13,6 +13,15 @@
    * Luis Ibanez
    * `Add_your_name_here`
 
+***
+
+### Prototyping with androidthings
+* #### Description:
+   * 
+* #### Team:
+   * Sarah Lain
+   * `Add_your_name_here`
+
 *** 
 
 ### [Vibrotactile Volume Rendering for VR Scientific Presentation](https://github.com/RCCVisHack/vibrotactile_volume_rendering)
