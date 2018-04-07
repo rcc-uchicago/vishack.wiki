@@ -8,6 +8,7 @@
 * #### Description:
    * The project started at the Hack the Stacks Hackathon of American Museum of Natural History.
    * [Background of the project](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes)
+   * [Slides Update](https://docs.google.com/presentation/d/11HTW6JCgpY_z7CiMPOE3drMDaRpWZQqjM6XePSCm3KM/edit#slide=id.p4)
    * Aims: Develop better visualization methods to do faster matching of 1-D plot
 * #### Team:
    * Luis Ibanez
