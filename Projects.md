@@ -73,7 +73,7 @@ presentation more accessible to blind/blind-deaf individuals
 
 ***
 
-### Visualizing Low-Dimensional representations of high-dimensional human genomic data
+### [Visualizing Low-Dimensional representations of high-dimensional human genomic data]()
 * #### Description: 
     * The 1000 Genomes data contains genome sequence data from ~2,500 individuals from 26 populations across the globe. This results in a table of variant frequencies per population.  This table has 88 million rows and 26 populations.  We have been working on different approaches to visualize this data. 
     * A first approach is using a genome browser we developed in collaboration with RCC [[http://popgen.uchicago.edu/ggv/]].  The browser shows a map for one variant at a time, which is nice but does not convey what typical geographic patterns in the data are. 
@@ -87,6 +87,8 @@ presentation more accessible to blind/blind-deaf individuals
    * John Novembre
    * Arjun Biddanda
    * `Add_your_name_here`
+
+
 
 ***
 
