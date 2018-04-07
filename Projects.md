@@ -132,6 +132,7 @@ presentation more accessible to blind/blind-deaf individuals
    * Giselle Requejo
    * Shen Han
    * Fiona Fan
+   * Jim Choi
    * `Add_your_name_here`
 
 ***
