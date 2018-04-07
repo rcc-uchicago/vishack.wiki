@@ -6,7 +6,7 @@
 
 ### [Darwin Notes Reconstruction](https://github.com/RCCVisHack/darwin-notes-image-processing)
 * #### Description:
-   * Charles Darwin, before writing "The Origin of Species", took notes for over 20 years.
+   * [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin), before writing [The Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species), took notes for over 20 years.
      * He took this notes in different notebooks
      * He then cut (with scissors) and paste them in different notebooks
      * This project aims at reconstructing the original notes before they were cut.
@@ -14,6 +14,7 @@
    * [Background of the project](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes)
    * [Slides Update](https://docs.google.com/presentation/d/11HTW6JCgpY_z7CiMPOE3drMDaRpWZQqjM6XePSCm3KM/edit#slide=id.p4)
    * Aims: Develop better visualization methods to do faster matching of 1-D plot
+![Darwin notebook](https://upload.wikimedia.org/wikipedia/commons/1/10/Darwin_Tree_1837.png)
 * #### Team:
    * Luis Ibanez
    * `Add_your_name_here`
